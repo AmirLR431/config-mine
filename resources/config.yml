@@ -1,0 +1,9 @@
+countdown-seconds: 10
+min-players: 2
+flip-interval-seconds: 12
+warning-seconds-before-flip: 3
+pull-strength: 0.6
+lobby-world: world
+lobby-x: 0
+lobby-y: 100
+lobby-z: 0

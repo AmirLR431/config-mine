@@ -1,0 +1,11 @@
+name: GravityFlipPlugin
+version: 1.0.0
+main: com.example.gravityflip.GravityFlipPlugin
+api-version: 1.20
+author: GravityFlipDev
+
+commands:
+  gravityflip:
+    description: Gravity Flip minigame command
+    aliases: [gflip]
+    usage: /gravityflip <create|setpos1|setpos2|setspawn|join|leave|start|list|delete>
